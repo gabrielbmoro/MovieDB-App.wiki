@@ -20,7 +20,7 @@ Unit tests workflow allow to run the lint checker, and run all unit tests. If an
 
 The deploy workflow idea is to deploy an APK in our public website in Bitrise platform.
 
-![Bitrise - deploy workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/aebff6bf-c805-445b-90e4-ef657b5582ab)
+![Bitrise - deploy workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/e7cbcd78-32d5-4318-8ada-a58cb1a0a0f1)
 
 ### Version
 
