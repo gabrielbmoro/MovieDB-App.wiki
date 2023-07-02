@@ -12,7 +12,7 @@ They are used to convert the data objects to entity objects recognized by the do
 The APP fetches data from the [Movie DB API](https://www.themoviedb.org). There is a code infrastructure using *Retrofit* where it is possible to keep this communication between the app and the server.
 
 ### Local Database
-The user can select their favorite movies and store them on a local database. There is a code layer using the *Room* library to keep easy the communication between the app and the Data Base.
+The user can select their favorite movies and store them on a local database. There is a code layer using the *Room* library to keep easy the communication between the app and the database.
 
 ### Local Preferences
 The user can also define which is the application theme. Currently, the app supports night mode, light mode, and automatic (defined by Android OS).
@@ -28,7 +28,7 @@ Contains all elements required to build the user interface.
 ### Screens
 Each package inside of screens represents a screen.
 
-A screen is defined by a `Composable` function that represents the screen itself, a `ViewModel` related, and a data holder object which represents the UI state for that screen.
+A screen is defined by a `Composable` function, a `ViewModel` related, and a data holder object which represents the UI state for that screen.
 
 ### Common
 `Composable` widgets, navigation graph definition, and others.
