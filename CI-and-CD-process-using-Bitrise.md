@@ -26,4 +26,5 @@ The deploy workflow idea is to deploy an APK in our public website in Bitrise pl
 
 Version workflow will update the releases section in GitHub web page, putting the release description.
 
-![Bitrise - version workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/1fd98389-45a4-4376-909f-bffe19041e7f)
+![Bitrise - version workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/ee53c23e-0950-4bbf-bb9f-ae0c9e7cf523)
+
