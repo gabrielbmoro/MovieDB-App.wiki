@@ -6,13 +6,13 @@ In this project, we have four workflows: setup, unit tests, deploy, and version.
 
 ### Setup
 
-This workflows defines the initial steps to authenticate Bitrise to clone the repository, set the java version, and export the authentication token in build time. The diagram bellow show more details:
+This workflow defines the initial steps to authenticate Bitrise to clone the repository, set the java version, and export the API authentication token in build time. The diagram bellow show more details:
 
 ![Bitrise - setup workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/838dfb2f-ed12-48eb-8352-3cd258fddc3f)
 
 ### Unit tests
 
-Unit tests workflow allow to run the lint checker, and run all unit tests. If any unit test fails, the entire workflow will fail as well.
+Unit tests workflow allows to run the lint checker, and run all unit tests. If a unit test fails, the entire workflow will fail as well.
 
 ![Bitrise - unitTests workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/e750da15-a2d3-4840-9495-5b8368aa34fd)
 
