@@ -14,7 +14,7 @@ This workflows defines the initial steps to authenticate Bitrise to clone the re
 
 Unit tests workflow allow to run the lint checker, and run all unit tests. If any unit test fails, the entire workflow will fail as well.
 
-![Bitrise - unitTests workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/472c7ebb-3df1-47da-a45a-537b8782b0ff)
+![Bitrise - unitTests workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/e750da15-a2d3-4840-9495-5b8368aa34fd)
 
 ### Deploy
 
