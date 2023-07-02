@@ -33,5 +33,5 @@ A screen is defined by a `Composable` function, a `ViewModel` related, and a dat
 ### Common
 `Composable` widgets, navigation graph definition, and others.
 
-### Core
+## Core
 The core layer starts the Dependency injection engine, the network setup, and the database configuration.
