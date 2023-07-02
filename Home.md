@@ -2,7 +2,7 @@
 
 ## Pages
 
-- Architecture Overview
+- [Architecture Overview](https://github.com/gabrielbmoro/MovieDB-Android/wiki/Architecture-Overview)
 
 - [CI & CD Process](https://github.com/gabrielbmoro/MovieDB-Android/wiki/CI-CD-process)
 
