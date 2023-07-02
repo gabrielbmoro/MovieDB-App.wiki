@@ -1,7 +1,9 @@
-# Welcome to the MovieDB-Android wiki!
+# MovieDB-Android wiki
 
 ## Pages
 
 - Architecture Overview
-- CI & CD Process
+
+- [CI & CD Process](https://github.com/gabrielbmoro/MovieDB-Android/wiki/CI-CD-process)
+
 - Next features roadmap
