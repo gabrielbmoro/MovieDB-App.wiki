@@ -26,11 +26,3 @@ Triggers when a PR is merged or a commit is made in the base branch.
 
 ![Bitrise - deploy workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/b58553fb-5205-4d53-93af-1761d4b42340)
 
-### Version
-
-Version workflow will update the releases section in GitHub web page, putting the release description.
-
-Triggers when a new tag is pushed to the server.
-
-![Bitrise - version workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/ee53c23e-0950-4bbf-bb9f-ae0c9e7cf523)
-
