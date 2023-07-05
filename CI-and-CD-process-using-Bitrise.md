@@ -24,5 +24,6 @@ The deploy workflow idea is to deploy an APK in our public website in Bitrise pl
 
 Triggers when a PR is merged or a commit is made in the base branch.
 
-![Bitrise - deploy workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/b58553fb-5205-4d53-93af-1761d4b42340)
+![Bitrise - deploy workflow](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/7bdf30d5-d427-4b7f-ae61-a12cb044f3ff)
 
+If you have any problems to install apps using Firebase App Distribution, you should take a look in your Google Play Protect settings.
