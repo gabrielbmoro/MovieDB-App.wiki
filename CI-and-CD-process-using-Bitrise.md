@@ -2,7 +2,7 @@
 
 Bitrise allows us to define workflows, grouping common steps what is useful because we can share steps between multiple workflows.
 
-In this project, we have three workflows: setup, unit tests, and deploy.
+In this project, we have three workflows: setup, unit tests, and deploy. If you are interest in this configuration, please take a look [here](https://app.bitrise.io/app/4aa44eea-43cf-4a4d-8996-5ed6f48d9512).
 
 ### Setup
 
