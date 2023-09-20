@@ -2,7 +2,7 @@
 
 ![Architecture Diagram](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/217cd964-3adf-40df-98d5-2365b5e14cb9)
 
-## Repository
+## Data
 This layer provides an interface used as a repository. It provides a single abstraction to interact with differents Data Sources.
 
 ### Mappers
