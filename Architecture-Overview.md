@@ -1,9 +1,9 @@
 # Architecture Overview
 
-![Architecture Diagram](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/9bff0367-9b29-4890-9d71-4ffe6121e790)
+![Architecture Diagram](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/b7b3eb69-e53b-4255-8772-171e77125a2b)
 
 ## Data
-This layer provides an interface used as a repository. It provides a single abstraction to interact with differents Data Sources.
+This layer provides a concrete implementation of a repository, and includes different Data Sources.
 
 ### Mappers
 They are used to convert the data objects to entity objects recognized by the domain layer.
@@ -20,10 +20,10 @@ The user can also define which is the application theme. Currently, the app supp
 ## Domain
 
 ### Use Cases
-This layer is the way used by `ViewModels` to access the repository.
+This layer is the entry point to access the business entities of the app.
 
 ## UI
-Contains all elements required to build the user interface.
+Contains all UI elements.
 
 ### Screens
 Each package inside of screens represents a screen.
