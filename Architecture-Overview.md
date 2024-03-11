@@ -1,6 +1,6 @@
 # Architecture Overview
 
-![Architecture Diagram](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/b7b3eb69-e53b-4255-8772-171e77125a2b)
+![Architecture Diagram](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/00143432-91b8-433e-92d4-e7e0a2814df3)
 
 ## Data
 This layer provides a concrete implementation of a repository, and includes different Data Sources.
