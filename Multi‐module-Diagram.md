@@ -1,1 +1,1 @@
-![Multi-module diagram](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/b35fdb37-0e5f-43ed-a6da-9663d3d6de87)
+![Multi-module diagram](https://github.com/gabrielbmoro/MovieDB-Android/assets/9204234/ad286470-9d7a-4317-a5be-ec61f51ec1ed)
